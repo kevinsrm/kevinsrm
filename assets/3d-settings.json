@@ -1,0 +1,25 @@
+{
+  "type": "normal",
+  "fileName": "profile-neon.svg",
+  "backgroundColor": "#0B1120",
+  "foregroundColor": "#CBD5E1",
+  "strongColor": "#E2E8F0",
+  "weakColor": "#64748B",
+  "radarColor": "#22D3EE",
+  "growingAnimation": true,
+  "contribColors": [
+    "#1E293B",
+    "#0E7490",
+    "#22D3EE",
+    "#A855F7",
+    "#F472B6"
+  ],
+  "l10n": {
+    "commit": "Commits",
+    "repo": "Repos",
+    "review": "Reviews",
+    "pullreq": "PRs",
+    "issue": "Issues",
+    "contrib": "contribuições"
+  }
+}

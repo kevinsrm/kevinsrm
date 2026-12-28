@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Kevin — kevinsrm</title>
+  <desc id="heroDesc">Banner animado em tema neon escuro: KEVIN, Full-Stack Developer, @kevinsrm, com anéis orbitais e um hexágono com o símbolo de código.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050816"/>
+      <stop offset="0.55" stop-color="#070D1C"/>
+      <stop offset="1" stop-color="#0B1120"/>
+    </linearGradient>
+
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#22D3EE" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.36"/>
+      <stop offset="45%" stop-color="#A855F7" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbPink" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E2E8F0">
+        <animate attributeName="stop-color" values="#E2E8F0;#22D3EE;#E2E8F0" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0.5" stop-color="#22D3EE">
+        <animate attributeName="stop-color" values="#22D3EE;#A855F7;#22D3EE" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#A855F7">
+        <animate attributeName="stop-color" values="#A855F7;#E2E8F0;#A855F7" dur="9s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.7" stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.6"/>
+      <stop offset="0.5" stop-color="#1E293B"/>
+      <stop offset="1" stop-color="#A855F7" stop-opacity="0.6"/>
+    </linearGradient>
+
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22D3EE" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#22D3EE" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="gridFade" cx="50%" cy="50%" r="72%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="1280" height="360" fill="url(#gridFade)"/>
+    </mask>
+
+    <filter id="glow" x="-30%" y="-60%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1278" height="358" rx="26"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1280" height="360" fill="url(#bg)"/>
+    <g mask="url(#gridMask)">
+      <rect width="1280" height="360" fill="url(#grid)"/>
+    </g>
+
+    <!-- orbes de luz -->
+    <circle cx="140" cy="20" r="270" fill="url(#orbCyan)">
+      <animate attributeName="cx" values="140;200;140" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="20;50;20" dur="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1160" cy="340" r="300" fill="url(#orbViolet)">
+      <animate attributeName="cx" values="1160;1100;1160" dur="18s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="340;310;340" dur="13s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="640" cy="360" r="220" fill="url(#orbPink)">
+      <animate attributeName="cx" values="640;680;640" dur="20s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- linha de varredura -->
+    <rect x="0" y="-80" width="1280" height="76" fill="url(#scan)">
+      <animate attributeName="y" values="-80;380;-80" dur="11s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- texto HUD superior -->
+    <text x="640" y="42" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="4" fill="#5B6B84">SYS.PROFILE // KEVINSRM</text>
+
+    <!-- cantos HUD -->
+    <g fill="none" stroke="#22D3EE" stroke-width="2" stroke-linecap="round" opacity="0.75">
+      <path d="M 48 92 V 48 H 92">
+        <animate attributeName="opacity" values="0.35;0.95;0.35" dur="4.5s" repeatCount="indefinite"/>
+      </path>
+      <path d="M 1232 268 V 312 H 1188"/>
+    </g>
+    <g fill="none" stroke="#A855F7" stroke-width="2" stroke-linecap="round" opacity="0.75">
+      <path d="M 1188 48 H 1232 V 92"/>
+      <path d="M 92 312 H 48 V 268">
+        <animate attributeName="opacity" values="0.95;0.35;0.95" dur="5.5s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- partículas -->
+    <g>
+      <circle cx="870" cy="92" r="2" fill="#22D3EE">
+        <animate attributeName="opacity" values="0.15;0.8;0.15" dur="3.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="905" cy="286" r="1.6" fill="#22D3EE">
+        <animate attributeName="opacity" values="0.7;0.15;0.7" dur="4.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="720" cy="70" r="1.5" fill="#A855F7">
+        <animate attributeName="opacity" values="0.2;0.85;0.2" dur="5.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="640" cy="320" r="2" fill="#F472B6">
+        <animate attributeName="opacity" values="0.15;0.7;0.15" dur="4.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1210" cy="110" r="2.2" fill="#A855F7">
+        <animate attributeName="opacity" values="0.6;0.15;0.6" dur="3.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1220" cy="286" r="1.8" fill="#22D3EE">
+        <animate attributeName="opacity" values="0.15;0.75;0.15" dur="5.8s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- status -->
+    <circle cx="90" cy="96" r="4.5" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="104" y="101" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="3" fill="#34D399">ONLINE <tspan fill="#5B6B84">// SEMPRE CONSTRUINDO</tspan></text>
+
+    <!-- nome -->
+    <text x="80" y="204" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="128" font-weight="800" letter-spacing="12" fill="#22D3EE" opacity="0.5" filter="url(#glow)">KEVIN</text>
+    <text x="80" y="204" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="128" font-weight="800" letter-spacing="12" fill="url(#nameGrad)">KEVIN</text>
+    <rect x="84" y="224" width="400" height="2.5" rx="1.25" fill="url(#rule)">
+      <animate attributeName="width" values="380;420;380" dur="6s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- handle + cursor -->
+    <text x="84" y="266" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" fill="#22D3EE" letter-spacing="1">@kevinsrm</text>
+    <rect x="239" y="244" width="11" height="25" rx="2" fill="#22D3EE">
+      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- taglines -->
+    <text x="84" y="308" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="700" letter-spacing="3.4" fill="#E2E8F0">FULL-STACK DEVELOPER</text>
+    <text x="84" y="334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing="2.1" fill="#7C8BA5">PYTHON <tspan fill="#22D3EE">·</tspan> NODE.JS <tspan fill="#A855F7">·</tspan> KOTLIN <tspan fill="#F472B6">·</tspan> JAVA <tspan fill="#22D3EE">·</tspan> PHP <tspan fill="#A855F7">·</tspan> SEGURANÇA</text>
+
+    <!-- gráfico orbital -->
+    <g>
+      <circle cx="1055" cy="180" r="112" fill="none" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="3 10">
+        <animateTransform attributeName="transform" type="rotate" from="0 1055 180" to="360 1055 180" dur="26s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1055" cy="180" r="88" fill="none" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="2 8">
+        <animateTransform attributeName="transform" type="rotate" from="360 1055 180" to="0 1055 180" dur="18s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1055" cy="180" r="72" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+
+      <g>
+        <circle cx="1167" cy="180" r="4" fill="#22D3EE">
+          <animate attributeName="opacity" values="0.6;1;0.6" dur="2.8s" repeatCount="indefinite"/>
+        </circle>
+        <animateTransform attributeName="transform" type="rotate" from="0 1055 180" to="360 1055 180" dur="13s" repeatCount="indefinite"/>
+      </g>
+      <g>
+        <circle cx="967" cy="180" r="3.2" fill="#A855F7"/>
+        <animateTransform attributeName="transform" type="rotate" from="360 1055 180" to="0 1055 180" dur="9s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- hexágono central -->
+      <polygon points="1111,180 1083,228.5 1027,228.5 999,180 1027,131.5 1083,131.5" fill="#081120" stroke="#22D3EE" stroke-width="2"/>
+      <polygon points="1099,180 1077,218 1033,218 1011,180 1033,142 1077,142" fill="none" stroke="#A855F7" stroke-opacity="0.55" stroke-width="1.3"/>
+      <text x="1055" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="34" font-weight="700" fill="url(#nameGrad)">&lt;/&gt;</text>
+    </g>
+
+    <!-- brilho inferior -->
+    <rect x="0" y="340" width="1280" height="20" fill="url(#scan)" opacity="0.5"/>
+  </g>
+
+  <rect x="1.5" y="1.5" width="1277" height="357" rx="25.5" fill="none" stroke="url(#border)" stroke-width="1.5"/>
+</svg>
